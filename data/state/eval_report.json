@@ -1,0 +1,779 @@
+{
+  "generated_at": "2026-12-17T11:49:16.356272+00:00",
+  "embedding_dim": 2048,
+  "current_config": {
+    "tau_min": 0.65,
+    "tau_margin": 0.02,
+    "tau_dup_abtt1": 0.47,
+    "time_window_days": 7
+  },
+  "anisotropy": {
+    "raw": {
+      "mean_vec_norm": 0.8254,
+      "cone_half_angle_deg": 34.37,
+      "pairwise_cos_mean": 0.6806,
+      "pairwise_cos_std": 0.0713,
+      "top1_uncentered_energy_pct": 68.3
+    },
+    "abtt1": {
+      "mean_vec_norm": 0.0164,
+      "cone_half_angle_deg": 89.06,
+      "pairwise_cos_mean": -0.0019,
+      "pairwise_cos_std": 0.155,
+      "top1_uncentered_energy_pct": 9.19
+    }
+  },
+  "space_comparison": [
+    {
+      "Space": "Raw Param 2 Cosine",
+      "Dedup ROC-AUC": 0.9989,
+      "Dedup PR-AUC": 0.9898,
+      "Best F1": 0.9524,
+      "Best τ": 0.8,
+      "Recall @ 100% Prec": 0.8438,
+      "τ @ 100% Prec": 0.82,
+      "Cross-Lingual R@1": 0.9583,
+      "Cross-Lingual MRR": 0.9792,
+      "12-Subcat Cluster ARI": 0.8616,
+      "12-Subcat Cluster NMI": 0.9528
+    },
+    {
+      "Space": "ABTT-1 (Centered − PC1)",
+      "Dedup ROC-AUC": 0.9998,
+      "Dedup PR-AUC": 0.9982,
+      "Best F1": 0.9841,
+      "Best τ": 0.48,
+      "Recall @ 100% Prec": 0.9688,
+      "τ @ 100% Prec": 0.48,
+      "Cross-Lingual R@1": 1.0,
+      "Cross-Lingual MRR": 1.0,
+      "12-Subcat Cluster ARI": 0.9599,
+      "12-Subcat Cluster NMI": 0.9825
+    }
+  ],
+  "snowball_audit": [
+    {
+      "incident_id": "INC-2026-0071",
+      "ward": "L",
+      "region": "Saki Naka",
+      "category": "Streetlights & Electricity",
+      "subcategory": "Exposed Wire",
+      "reports": 3,
+      "unsolved_count": 3,
+      "unique_regions": 1,
+      "regions": {
+        "Saki Naka": 3
+      },
+      "languages": {
+        "English": 1,
+        "Hinglish": 1,
+        "Marathi": 1
+      }
+    },
+    {
+      "incident_id": "INC-2026-0078",
+      "ward": "F/S",
+      "region": "Parel",
+      "category": "Water Supply",
+      "subcategory": "Supply Disruption",
+      "reports": 3,
+      "unsolved_count": 3,
+      "unique_regions": 1,
+      "regions": {
+        "Parel": 3
+      },
+      "languages": {
+        "Marathi": 1,
+        "Hindi": 1,
+        "English": 1
+      }
+    },
+    {
+      "incident_id": "INC-2026-0090",
+      "ward": "F/S",
+      "region": "Hindmata",
+      "category": "Public Health & Safety",
+      "subcategory": "Stagnant Water / Mosquitoes",
+      "reports": 3,
+      "unsolved_count": 3,
+      "unique_regions": 1,
+      "regions": {
+        "Hindmata": 3
+      },
+      "languages": {
+        "English": 1,
+        "Hindi": 1,
+        "Marathi": 1
+      }
+    },
+    {
+      "incident_id": "INC-2026-0098",
+      "ward": "K/W",
+      "region": "Andheri West",
+      "category": "Solid Waste",
+      "subcategory": "Uncollected Garbage",
+      "reports": 3,
+      "unsolved_count": 3,
+      "unique_regions": 1,
+      "regions": {
+        "Andheri West": 3
+      },
+      "languages": {
+        "Marathi": 1,
+        "Hindi": 1,
+        "English": 1
+      }
+    },
+    {
+      "incident_id": "INC-2026-0106",
+      "ward": "K/W",
+      "region": "Andheri West",
+      "category": "Water Supply",
+      "subcategory": "Contaminated Water",
+      "reports": 3,
+      "unsolved_count": 3,
+      "unique_regions": 1,
+      "regions": {
+        "Andheri West": 3
+      },
+      "languages": {
+        "English": 1,
+        "Marathi": 1,
+        "Hinglish": 1
+      }
+    }
+  ],
+  "routing_curated": {
+    "total": 60,
+    "correct": 57,
+    "accuracy": 0.95,
+    "macro_f1": 0.9655,
+    "in_domain_conf_stats": {
+      "count": 460,
+      "mean": 0.7892,
+      "p10": 0.7157,
+      "p50": 0.7844,
+      "p90": 0.8694,
+      "max": 0.98
+    },
+    "in_domain_margin_stats": {
+      "count": 460,
+      "mean": 0.0413,
+      "p10": 0.0048,
+      "p50": 0.0297,
+      "p90": 0.0828,
+      "max": 0.263
+    }
+  },
+  "routing_ood": {
+    "total": 10,
+    "rejected_at_tau_min": 10,
+    "max_score": 0.6341,
+    "stats": {
+      "count": 10,
+      "mean": 0.4624,
+      "p10": 0.4003,
+      "p50": 0.452,
+      "p90": 0.5153,
+      "max": 0.6341
+    },
+    "samples": [
+      {
+        "query": "Who won yesterday's IPL cricket match in Mumbai?",
+        "max_centroid_sim": 0.4247
+      },
+      {
+        "query": "Can you suggest a good vada pav recipe using boiled potatoes?",
+        "max_centroid_sim": 0.409
+      },
+      {
+        "query": "What is the best laptop under 60000 rupees for college coding?",
+        "max_centroid_sim": 0.39
+      },
+      {
+        "query": "India vs Australia ODI match scorecard and Virat Kohli century",
+        "max_centroid_sim": 0.4491
+      },
+      {
+        "query": "Train ticket refund status for IRCTC PNR 4829103847",
+        "max_centroid_sim": 0.5021
+      },
+      {
+        "query": "Please recommend a romantic Marathi movie to watch this weekend",
+        "max_centroid_sim": 0.4015
+      },
+      {
+        "query": "My mobile phone screen cracked after dropping it on the floor",
+        "max_centroid_sim": 0.6341
+      },
+      {
+        "query": "How to prepare for GATE CSE data structures and algorithms?",
+        "max_centroid_sim": 0.4672
+      },
+      {
+        "query": "Current gold price per 10 grams in Mumbai today",
+        "max_centroid_sim": 0.4549
+      },
+      {
+        "query": "Forgot my Gmail password and recovery phone number is inactive",
+        "max_centroid_sim": 0.4916
+      }
+    ],
+    "recommended_tau_min": 0.65
+  },
+  "similarity_stats": {
+    "abtt1_true_cross_lingual_dup": {
+      "count": 32,
+      "mean": 0.699,
+      "p10": 0.5768,
+      "p50": 0.6989,
+      "p90": 0.8409,
+      "max": 0.927
+    },
+    "abtt1_hard_neg_same_cat_diff_sub": {
+      "count": 300,
+      "mean": 0.1911,
+      "p10": 0.0115,
+      "p50": 0.2114,
+      "p90": 0.3404,
+      "max": 0.4672
+    },
+    "raw_true_cross_lingual_dup": {
+      "count": 32,
+      "mean": 0.8739,
+      "p10": 0.8073,
+      "p50": 0.8803,
+      "p90": 0.9388,
+      "max": 0.9715
+    },
+    "raw_hard_neg_same_cat_diff_sub": {
+      "count": 300,
+      "mean": 0.6759,
+      "p10": 0.5883,
+      "p50": 0.6838,
+      "p90": 0.7528,
+      "max": 0.8185
+    }
+  },
+  "dedup_sweep": [
+    {
+      "tau": 0.1,
+      "precision": 0.1236,
+      "recall": 1.0,
+      "f1": 0.2199,
+      "tp": 32,
+      "fp": 227,
+      "fn": 0,
+      "tn": 73
+    },
+    {
+      "tau": 0.12,
+      "precision": 0.127,
+      "recall": 1.0,
+      "f1": 0.2254,
+      "tp": 32,
+      "fp": 220,
+      "fn": 0,
+      "tn": 80
+    },
+    {
+      "tau": 0.14,
+      "precision": 0.1317,
+      "recall": 1.0,
+      "f1": 0.2327,
+      "tp": 32,
+      "fp": 211,
+      "fn": 0,
+      "tn": 89
+    },
+    {
+      "tau": 0.16,
+      "precision": 0.1391,
+      "recall": 1.0,
+      "f1": 0.2443,
+      "tp": 32,
+      "fp": 198,
+      "fn": 0,
+      "tn": 102
+    },
+    {
+      "tau": 0.18,
+      "precision": 0.1502,
+      "recall": 1.0,
+      "f1": 0.2612,
+      "tp": 32,
+      "fp": 181,
+      "fn": 0,
+      "tn": 119
+    },
+    {
+      "tau": 0.2,
+      "precision": 0.1641,
+      "recall": 1.0,
+      "f1": 0.2819,
+      "tp": 32,
+      "fp": 163,
+      "fn": 0,
+      "tn": 137
+    },
+    {
+      "tau": 0.22,
+      "precision": 0.1829,
+      "recall": 1.0,
+      "f1": 0.3092,
+      "tp": 32,
+      "fp": 143,
+      "fn": 0,
+      "tn": 157
+    },
+    {
+      "tau": 0.24,
+      "precision": 0.2133,
+      "recall": 1.0,
+      "f1": 0.3516,
+      "tp": 32,
+      "fp": 118,
+      "fn": 0,
+      "tn": 182
+    },
+    {
+      "tau": 0.26,
+      "precision": 0.2481,
+      "recall": 1.0,
+      "f1": 0.3975,
+      "tp": 32,
+      "fp": 97,
+      "fn": 0,
+      "tn": 203
+    },
+    {
+      "tau": 0.28,
+      "precision": 0.2991,
+      "recall": 1.0,
+      "f1": 0.4604,
+      "tp": 32,
+      "fp": 75,
+      "fn": 0,
+      "tn": 225
+    },
+    {
+      "tau": 0.3,
+      "precision": 0.3678,
+      "recall": 1.0,
+      "f1": 0.5378,
+      "tp": 32,
+      "fp": 55,
+      "fn": 0,
+      "tn": 245
+    },
+    {
+      "tau": 0.32,
+      "precision": 0.4384,
+      "recall": 1.0,
+      "f1": 0.6095,
+      "tp": 32,
+      "fp": 41,
+      "fn": 0,
+      "tn": 259
+    },
+    {
+      "tau": 0.34,
+      "precision": 0.5079,
+      "recall": 1.0,
+      "f1": 0.6737,
+      "tp": 32,
+      "fp": 31,
+      "fn": 0,
+      "tn": 269
+    },
+    {
+      "tau": 0.36,
+      "precision": 0.6154,
+      "recall": 1.0,
+      "f1": 0.7619,
+      "tp": 32,
+      "fp": 20,
+      "fn": 0,
+      "tn": 280
+    },
+    {
+      "tau": 0.38,
+      "precision": 0.7442,
+      "recall": 1.0,
+      "f1": 0.8533,
+      "tp": 32,
+      "fp": 11,
+      "fn": 0,
+      "tn": 289
+    },
+    {
+      "tau": 0.4,
+      "precision": 0.8205,
+      "recall": 1.0,
+      "f1": 0.9014,
+      "tp": 32,
+      "fp": 7,
+      "fn": 0,
+      "tn": 293
+    },
+    {
+      "tau": 0.42,
+      "precision": 0.8649,
+      "recall": 1.0,
+      "f1": 0.9275,
+      "tp": 32,
+      "fp": 5,
+      "fn": 0,
+      "tn": 295
+    },
+    {
+      "tau": 0.44,
+      "precision": 0.9412,
+      "recall": 1.0,
+      "f1": 0.9697,
+      "tp": 32,
+      "fp": 2,
+      "fn": 0,
+      "tn": 298
+    },
+    {
+      "tau": 0.46,
+      "precision": 0.9394,
+      "recall": 0.9688,
+      "f1": 0.9538,
+      "tp": 31,
+      "fp": 2,
+      "fn": 1,
+      "tn": 298
+    },
+    {
+      "tau": 0.48,
+      "precision": 1.0,
+      "recall": 0.9688,
+      "f1": 0.9841,
+      "tp": 31,
+      "fp": 0,
+      "fn": 1,
+      "tn": 300
+    },
+    {
+      "tau": 0.5,
+      "precision": 1.0,
+      "recall": 0.9688,
+      "f1": 0.9841,
+      "tp": 31,
+      "fp": 0,
+      "fn": 1,
+      "tn": 300
+    },
+    {
+      "tau": 0.52,
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.9677,
+      "tp": 30,
+      "fp": 0,
+      "fn": 2,
+      "tn": 300
+    },
+    {
+      "tau": 0.54,
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.9677,
+      "tp": 30,
+      "fp": 0,
+      "fn": 2,
+      "tn": 300
+    },
+    {
+      "tau": 0.56,
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.9677,
+      "tp": 30,
+      "fp": 0,
+      "fn": 2,
+      "tn": 300
+    },
+    {
+      "tau": 0.58,
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333,
+      "tp": 28,
+      "fp": 0,
+      "fn": 4,
+      "tn": 300
+    },
+    {
+      "tau": 0.6,
+      "precision": 1.0,
+      "recall": 0.8438,
+      "f1": 0.9153,
+      "tp": 27,
+      "fp": 0,
+      "fn": 5,
+      "tn": 300
+    },
+    {
+      "tau": 0.62,
+      "precision": 1.0,
+      "recall": 0.7812,
+      "f1": 0.8772,
+      "tp": 25,
+      "fp": 0,
+      "fn": 7,
+      "tn": 300
+    },
+    {
+      "tau": 0.64,
+      "precision": 1.0,
+      "recall": 0.7188,
+      "f1": 0.8364,
+      "tp": 23,
+      "fp": 0,
+      "fn": 9,
+      "tn": 300
+    },
+    {
+      "tau": 0.66,
+      "precision": 1.0,
+      "recall": 0.625,
+      "f1": 0.7692,
+      "tp": 20,
+      "fp": 0,
+      "fn": 12,
+      "tn": 300
+    },
+    {
+      "tau": 0.68,
+      "precision": 1.0,
+      "recall": 0.5938,
+      "f1": 0.7451,
+      "tp": 19,
+      "fp": 0,
+      "fn": 13,
+      "tn": 300
+    },
+    {
+      "tau": 0.7,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "tp": 16,
+      "fp": 0,
+      "fn": 16,
+      "tn": 300
+    },
+    {
+      "tau": 0.72,
+      "precision": 1.0,
+      "recall": 0.4375,
+      "f1": 0.6087,
+      "tp": 14,
+      "fp": 0,
+      "fn": 18,
+      "tn": 300
+    },
+    {
+      "tau": 0.74,
+      "precision": 1.0,
+      "recall": 0.3438,
+      "f1": 0.5116,
+      "tp": 11,
+      "fp": 0,
+      "fn": 21,
+      "tn": 300
+    },
+    {
+      "tau": 0.76,
+      "precision": 1.0,
+      "recall": 0.2188,
+      "f1": 0.359,
+      "tp": 7,
+      "fp": 0,
+      "fn": 25,
+      "tn": 300
+    },
+    {
+      "tau": 0.78,
+      "precision": 1.0,
+      "recall": 0.2188,
+      "f1": 0.359,
+      "tp": 7,
+      "fp": 0,
+      "fn": 25,
+      "tn": 300
+    },
+    {
+      "tau": 0.8,
+      "precision": 1.0,
+      "recall": 0.2188,
+      "f1": 0.359,
+      "tp": 7,
+      "fp": 0,
+      "fn": 25,
+      "tn": 300
+    },
+    {
+      "tau": 0.82,
+      "precision": 1.0,
+      "recall": 0.125,
+      "f1": 0.2222,
+      "tp": 4,
+      "fp": 0,
+      "fn": 28,
+      "tn": 300
+    },
+    {
+      "tau": 0.84,
+      "precision": 1.0,
+      "recall": 0.125,
+      "f1": 0.2222,
+      "tp": 4,
+      "fp": 0,
+      "fn": 28,
+      "tn": 300
+    },
+    {
+      "tau": 0.86,
+      "precision": 1.0,
+      "recall": 0.0938,
+      "f1": 0.1714,
+      "tp": 3,
+      "fp": 0,
+      "fn": 29,
+      "tn": 300
+    }
+  ],
+  "best_dedup_f1": {
+    "tau": 0.48,
+    "precision": 1.0,
+    "recall": 0.9688,
+    "f1": 0.9841,
+    "tp": 31,
+    "fp": 0,
+    "fn": 1,
+    "tn": 300
+  },
+  "precision_first_dedup": {
+    "tau": 0.48,
+    "precision": 1.0,
+    "recall": 0.9688,
+    "f1": 0.9841,
+    "tp": 31,
+    "fp": 0,
+    "fn": 1,
+    "tn": 300
+  },
+  "cross_lingual_retrieval": {
+    "queries": 24,
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "mrr": 1.0
+  },
+  "bmc_dropdown_disagreements_count": 117,
+  "bmc_dropdown_disagreements_sample": [
+    {
+      "ticket_id": "BMC25-000060",
+      "ward": "K/W",
+      "region": "Lokhandwala",
+      "reported_dropdown": "Pothole",
+      "predicted_category": "Drainage & Sewerage",
+      "predicted_subcategory": "Waterlogging",
+      "confidence": 0.7367,
+      "text": "Lokhandwala station road pe itna paani hai ki bus band hai. BMC kab aayegi?"
+    },
+    {
+      "ticket_id": "BMC25-000128",
+      "ward": "F/N",
+      "region": "Antop Hill",
+      "reported_dropdown": "Choked drain / nullah overflow",
+      "predicted_category": "Roads & Footpaths",
+      "predicted_subcategory": "Pothole",
+      "confidence": 0.7411,
+      "text": "bhai sion trombay road pe municipal school ke paas bahut bada khadda hai, roz koi na koi girta hai. please jaldi theek karo"
+    },
+    {
+      "ticket_id": "BMC25-000160",
+      "ward": "F/N",
+      "region": "Antop Hill",
+      "reported_dropdown": "Waterlogging",
+      "predicted_category": "Roads & Footpaths",
+      "predicted_subcategory": "Pothole",
+      "confidence": 0.7031,
+      "text": "Kitni baar complaint karein? Sion Trombay Road Antop Hill pe wahi gadda phir se khul gaya"
+    },
+    {
+      "ticket_id": "BMC25-000318",
+      "ward": "F/N",
+      "region": "Sion",
+      "reported_dropdown": "Pothole",
+      "predicted_category": "Drainage & Sewerage",
+      "predicted_subcategory": "Waterlogging",
+      "confidence": 0.7867,
+      "text": "Sion में पानी भर गया है, एम्बुलेंस नहीं निकल पा रही."
+    },
+    {
+      "ticket_id": "BMC25-000256",
+      "ward": "F/S",
+      "region": "Dadar East",
+      "reported_dropdown": "Choked drain / nullah overflow",
+      "predicted_category": "Solid Waste",
+      "predicted_subcategory": "Uncollected Garbage",
+      "confidence": 0.6718,
+      "text": "Kitni baar complaint karein? Dr Babasaheb Ambedkar Road Dadar East pe wahi gadda phir se khul gaya"
+    },
+    {
+      "ticket_id": "BMC25-000394",
+      "ward": "F/S",
+      "region": "Parel",
+      "reported_dropdown": "Choked drain / nullah overflow",
+      "predicted_category": "Roads & Footpaths",
+      "predicted_subcategory": "Broken paver blocks",
+      "confidence": 0.7249,
+      "text": "Ganpati mandal pandal जवळ रस्त्यावर मोठा खड्डा आहे, Parel. लवकर दुरुस्त करा."
+    },
+    {
+      "ticket_id": "BMC25-000397",
+      "ward": "L",
+      "region": "Saki Naka",
+      "reported_dropdown": "Road cave-in",
+      "predicted_category": "Public Health & Safety",
+      "predicted_subcategory": "Fallen Tree",
+      "confidence": 0.7138,
+      "text": "Bhai LBS Marg pe mandir ke paas bahut bada khadda hai, roz koi na koi girta hai. Please jaldi theek karo"
+    },
+    {
+      "ticket_id": "BMC25-000386",
+      "ward": "F/N",
+      "region": "Sion",
+      "reported_dropdown": "Pothole",
+      "predicted_category": "Drainage & Sewerage",
+      "predicted_subcategory": "Open or broken manhole",
+      "confidence": 0.8479,
+      "text": "Eastern Express Highway वर गटाराचे झाकण उघडे आहे, खूप धोकादायक आहे."
+    },
+    {
+      "ticket_id": "BMC25-000405",
+      "ward": "L",
+      "region": "Saki Naka",
+      "reported_dropdown": "Open or broken manhole",
+      "predicted_category": "Roads & Footpaths",
+      "predicted_subcategory": "Pothole",
+      "confidence": 0.7593,
+      "text": "vegetable market जवळ रस्त्यावर मोठा खड्डा आहे, Saki Naka Junction. लवकर दुरुस्त करा."
+    },
+    {
+      "ticket_id": "BMC25-000628",
+      "ward": "F/S",
+      "region": "Sewri",
+      "reported_dropdown": "Open or broken manhole",
+      "predicted_category": "Solid Waste",
+      "predicted_subcategory": "Uncollected Garbage",
+      "confidence": 0.661,
+      "text": "Bhai Acharya Donde Marg pe vegetable market ke paas bahut bada khadda hai, roz koi na koi girta hai. Please jaldi theek karo"
+    }
+  ]
+}

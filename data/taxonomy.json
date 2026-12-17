@@ -1,0 +1,238 @@
+{
+  "departments": [
+    {
+      "category": "Roads & Footpaths",
+      "department": "Roads & Traffic Dept (BMC)",
+      "subcategories": [
+        {
+          "name": "Pothole",
+          "base_priority_weight": 25,
+          "anchors": [
+            "Deep pothole on the main road causing traffic jam and bike accidents",
+            "सड़क पर बड़े गड्ढे हो गए हैं, गाड़ियां चलाना मुश्किल है",
+            "Main road pe bahut bade gaddhe hain, two-wheeler gir rahe hain",
+            "रस्त्यावर मोठे खड्डे पडले आहेत, वाहतूक कोंडी होत आहे",
+            "சாலையில் பெரிய பள்ளங்கள் உள்ளன, வாகனங்கள் செல்ல முடியவில்லை"
+          ]
+        },
+        {
+          "name": "Road cave-in",
+          "base_priority_weight": 40,
+          "anchors": [
+            "Part of the asphalt road has caved in and collapsed near the junction",
+            "सड़क का एक हिस्सा धंस गया है, बड़ा गड्ढा बन गया है",
+            "Road ka hissa andar dhas gaya hai, heavy vehicle gir sakta hai",
+            "रस्त्याचा काही भाग खचला आहे, मोठा अपघात होऊ शकतो",
+            "சாலையின் ஒரு பகுதி உள்வாங்கி இடிந்து விழுந்துள்ளது"
+          ]
+        },
+        {
+          "name": "Broken paver blocks",
+          "base_priority_weight": 20,
+          "anchors": [
+            "Loose and broken paver blocks on the footpath and junction causing pedestrians to trip",
+            "फुटपाथ के पेवर ब्लॉक टूट गए हैं और उखड़ गए हैं",
+            "Footpath ke paver blocks toot gaye hain, chalne mein dikkat ho rahi hai",
+            "फूटपाथचे पेव्हर ब्लॉक तुटले आणि निखळले आहेत, चालताना लोक पडत आहेत",
+            "நடைபாதையில் உள்ள பேவர் பிளாக்குகள் உடைந்து நடக்க முடியாமல் உள்ளது"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Drainage & Sewerage",
+      "department": "Storm Water Drains & Sewerage Dept",
+      "subcategories": [
+        {
+          "name": "Waterlogging",
+          "base_priority_weight": 35,
+          "anchors": [
+            "Knee-deep rainwater flooding and waterlogging on the street stopping buses and cars",
+            "बारिश का पानी सड़क पर घुटनों तक भर गया है, गाड़ियां बंद हो रही हैं",
+            "Barish ka paani road pe ghutne tak bhar gaya hai, traffic band hai",
+            "पावसाचे पाणी रस्त्यावर साचले आहे, गाड्या अडकल्या आहेत, पंप पाठवा",
+            "மழைநீர் சாலையில் முழங்கால் அளவு தேங்கி போக்குவரத்து பாதிக்கப்பட்டுள்ளது"
+          ]
+        },
+        {
+          "name": "Open or broken manhole",
+          "base_priority_weight": 45,
+          "anchors": [
+            "Uncovered open manhole with broken lid in the middle of the road, severe safety hazard",
+            "सड़क पर मैनहोल का ढक्कन टूटा हुआ और खुला है, कोई भी गिर सकता है",
+            "Manhole ka dhakkan khula hai aur toota hua hai, bahut khatarnak hai",
+            "रस्त्यावरील मॅनहोलचे झाकण तुटले आहे आणि उघडे आहे, धोकादायक स्थिती",
+            "சாலையில் உள்ள பாதாள சாக்கடை மூடி உடைந்து திறந்த நிலையில் உள்ளது"
+          ]
+        },
+        {
+          "name": "Choked drain / nullah overflow",
+          "base_priority_weight": 30,
+          "anchors": [
+            "Blocked storm water drain and overflowing nullah spilling dirty sewage onto the lane",
+            "नाली जाम हो गई है और नाले का गंदा पानी सड़क पर बह रहा है",
+            "Nali aur nullah choke ho gaya hai, ganda gutter ka paani bahar aa raha hai",
+            "गटार आणि नाला तुंबला आहे, घाणेरडे पाणी रस्त्यावर येत आहे",
+            "சாக்கடை கால்வாய் அடைத்து கழிவுநீர் தெருவில் வழிகிறது"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Water Supply",
+      "department": "Hydraulic Engineer Dept (Water)",
+      "subcategories": [
+        {
+          "name": "Supply Disruption",
+          "base_priority_weight": 35,
+          "anchors": [
+            "No drinking water supply in our building and locality taps for the last three days",
+            "हमारे इलाके में पिछले तीन दिनों से पीने का पानी नहीं आ रहा है",
+            "Hamare area mein 3 din se nal mein paani nahi aa raha hai, low pressure hai",
+            "आमच्या परिसरात तीन दिवसांपासून पिण्याचे पाणी येत नाही, कमी दाबाने पाणी येते",
+            "எங்கள் பகுதியில் கடந்த மூன்று நாட்களாக குடிநீர் விநியோகம் இல்லை"
+          ]
+        },
+        {
+          "name": "Contaminated Water",
+          "base_priority_weight": 40,
+          "anchors": [
+            "Muddy foul-smelling contaminated drinking water coming from household taps",
+            "नल से गंदा, बदबूदार और मटमैला पीने का पानी आ रहा है",
+            "Tap se ganda aur badboodar peene ka paani aa raha hai, log bimar pad rahe hain",
+            "नळातून दूषित, गढूळ आणि दुर्गंधीयुक्त पिण्याचे पाणी येत आहे",
+            "குழாயில் கலங்கலான மற்றும் துர்நாற்றம் வீசும் குடிநீர் வருகிறது"
+          ]
+        },
+        {
+          "name": "Pipe Leakage",
+          "base_priority_weight": 30,
+          "anchors": [
+            "Main municipal drinking water pipeline has burst and clean water is leaking continuously",
+            "पीने के पानी की मुख्य पाइपलाइन फट गई है और हजारों लीटर पानी बर्बाद हो रहा है",
+            "Drinking water pipeline phat gayi hai, saaf paani continuously leak ho raha hai",
+            "पिण्याच्या पाण्याची मुख्य पाईपलाईन फुटली असून मोठ्या प्रमाणात पाणी वाया जात आहे",
+            "குடிநீர் குழாய் உடைந்து சுத்தமான தண்ணீர் தொடர்ந்து வீணாகிறது"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Solid Waste",
+      "department": "Solid Waste Management (SWM)",
+      "subcategories": [
+        {
+          "name": "Uncollected Garbage",
+          "base_priority_weight": 25,
+          "anchors": [
+            "Garbage collection van has not visited our lane for four days and waste is piling up",
+            "हमारे इलाके में चार दिन से कचरा गाड़ी नहीं आई है, कचरा जमा हो गया है",
+            "Kachra gaadi 4 din se nahi aayi hai, society ke bahar kachra jama hai",
+            "आमच्या गल्लीत चार दिवसांपासून कचरा गाडी आली नाही, कचऱ्याचे ढीग साचले आहेत",
+            "எங்கள் தெருவில் நான்கு நாட்களாக குப்பை வண்டி வரவில்லை, குப்பை தேங்கியுள்ளது"
+          ]
+        },
+        {
+          "name": "Overflowing Bin",
+          "base_priority_weight": 20,
+          "anchors": [
+            "Public municipal dustbin is completely overflowing with rotting waste and bad smell",
+            "सार्वजनिक कूड़ेदान पूरी तरह भर गया है और कचरा बाहर फैल रहा है",
+            "Public dustbin overflow ho raha hai, bahut badboo aa rahi hai",
+            "सार्वजनिक कचराकुंडी पूर्णपणे भरून वाहू लागली आहे, दुर्गंधी पसरली आहे",
+            "பொது குப்பைத் தொட்டி நிரம்பி வழிந்து துர்நாற்றம் வீசுகிறது"
+          ]
+        },
+        {
+          "name": "Illegal Dumping",
+          "base_priority_weight": 20,
+          "anchors": [
+            "Construction debris and plastic waste being illegally dumped on the open plot",
+            "खाली जमीन और सड़क किनारे अवैध रूप से मलबा और कचरा फेंका जा रहा है",
+            "Road ke kinare construction debris aur malba illegally dump kiya ja raha hai",
+            "मोकळ्या जागेवर बेकायदेशीरपणे बांधकामाचा राडारोडा आणि कचरा टाकला जात आहे",
+            "காலி இடத்தில் கட்டுமானக் கழிவுகள் சட்டவிரோதமாகக் கொட்டப்படுகின்றன"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Streetlights & Electricity",
+      "department": "Mechanical & Electrical Dept",
+      "subcategories": [
+        {
+          "name": "Non-functional Streetlight",
+          "base_priority_weight": 25,
+          "anchors": [
+            "Streetlights on our road have been switched off and dark for a week, unsafe at night",
+            "हमारी गली की स्ट्रीट लाइट एक हफ्ते से बंद है, रात में पूरा अंधेरा रहता है",
+            "Gali ki street light 5 din se band hai, raat mein chalna unsafe hai",
+            "आमच्या रस्त्यावरील स्ट्रीट लाईट आठवड्यापासून बंद आहेत, रात्री अंधार असतो",
+            "எங்கள் தெருவிளக்குகள் ஒரு வாரமாக எரியவில்லை, இரவில் இருட்டாக உள்ளது"
+          ]
+        },
+        {
+          "name": "Exposed Wire",
+          "base_priority_weight": 45,
+          "anchors": [
+            "Live electric wire dangling low from the street pole sparking in the rain",
+            "बिजली के खंभे से नंगा तार लटक रहा है और चिंगारी निकल रही है",
+            "Electric pole se open live wire latak raha hai, current lagne ka dar hai",
+            "विजेच्या खांबावरून उघडी तार लोंबकळत आहे, शॉक लागण्याचा धोका आहे",
+            "மின்கம்பத்தில் இருந்து மின்சார கம்பி அறுந்து தொங்கிக்கொண்டிருக்கிறது"
+          ]
+        },
+        {
+          "name": "Power Outage",
+          "base_priority_weight": 30,
+          "anchors": [
+            "Frequent power cuts and feeder pillar tripping in the neighborhood every evening",
+            "इलाके में बार-बार बिजली जा रही है और फीडर बॉक्स खराब है",
+            "Area mein roz shaam ko light chali jaati hai, voltage fluctuation hai",
+            "परिसरात वारंवार वीज पुरवठा खंडित होत आहे आणि फिडर बॉक्स बंद पडत आहे",
+            "பகுதியில் அடிக்கடி மின்சாரம் துண்டிக்கப்படுகிறது"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Public Health & Safety",
+      "department": "Public Health & Gardens Dept",
+      "subcategories": [
+        {
+          "name": "Stray Animal Menace",
+          "base_priority_weight": 25,
+          "anchors": [
+            "Aggressive stray dogs chasing pedestrians and children near the school gate",
+            "स्कूल के पास आवारा कुत्तों का आतंक है, लोगों को काट रहे हैं",
+            "Society ke bahar stray dogs bahut badh gaye hain, bachchon pe bhaunkte hain",
+            "परिसरात भटक्या कुत्र्यांचा उपद्रव वाढला आहे, लहान मुलांवर हल्ला करत आहेत",
+            "பள்ளி அருகே தெருநாய்கள் தொல்லை அதிகமாக உள்ளது"
+          ]
+        },
+        {
+          "name": "Stagnant Water / Mosquitoes",
+          "base_priority_weight": 30,
+          "anchors": [
+            "Stagnant water breeding mosquitoes causing dengue and malaria risk, fogging needed",
+            "जमे हुए पानी से मच्छर बहुत बढ़ गए हैं, डेंगू का खतरा है, फॉगिंग करवाएं",
+            "Machhar bahut badh gaye hain, dengue malaria ka khatra hai, fogging karwao",
+            "साचलेल्या पाण्यामुळे डासांचा प्रादुर्भाव वाढला आहे, धूर फवारणी करा",
+            "தேங்கிய நீரால் கொசுத் தொல்லை அதிகரித்துள்ளது, புகை மருந்து அடிக்கவும்"
+          ]
+        },
+        {
+          "name": "Fallen Tree",
+          "base_priority_weight": 40,
+          "anchors": [
+            "Large tree branch has fallen on the road blocking traffic and parked cars",
+            "बड़ा पेड़ गिरकर सड़क पर आ गया है जिससे रास्ता पूरी तरह बंद है",
+            "Bada ped gir gaya hai road pe, rasta block ho gaya hai",
+            "मोठे झाड रस्त्यावर कोसळले असून वाहतूक पूर्णपणे ठप्प झाली आहे",
+            "பெரிய மரம் சாலையில் விழுந்து போக்குவரத்தைத் தடுத்துள்ளது"
+          ]
+        }
+      ]
+    }
+  ]
+}
